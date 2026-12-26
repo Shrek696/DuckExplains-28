@@ -145,6 +145,8 @@ There is no build step, and it works offline.
 | `illustrations.js` | The duck and the ten interactive illustrations |
 | `style.css` | Colors, type and layout |
 
+[Part 29 — Ultimate IT Final Exam](https://shrek696.github.io/DuckExplains-29/)
+
 ## Previous DuckExplains projects
 
 - [Part 1](https://shrek696.github.io/DuckExplains/): repo, fork, star, README

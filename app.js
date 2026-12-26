@@ -108,6 +108,7 @@ function home() {
           <div class="status">${status}</div></div></a>`;
       }).join("")}</div></section>
     <details class="other-parts"><summary>Previous DuckExplains</summary><nav aria-label="Earlier parts">${prior.join("")}</nav></details>
+    <a class="button" href="https://shrek696.github.io/DuckExplains-29/">Part 29 — Ultimate IT Final Exam</a>
     <footer>${state.resume ? reset("Reset progress") : ""}<p>Free. No account. Learn at your own pace.</p></footer>`;
 }
 
