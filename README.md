@@ -147,6 +147,8 @@ There is no build step, and it works offline.
 
 [Part 29 — Ultimate IT Final Exam](https://shrek696.github.io/DuckExplains-29/)
 
+[Part 30 — Final Explainer Lesson: Cybersecurity](https://shrek696.github.io/DuckExplains-30/)
+
 ## Previous DuckExplains projects
 
 - [Part 1](https://shrek696.github.io/DuckExplains/): repo, fork, star, README
